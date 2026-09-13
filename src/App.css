@@ -638,3 +638,17 @@ main{
   .timeline-item{ grid-template-columns: 1fr; gap: 6px; }
   .skills-grid{ grid-template-columns: 1fr 1fr; }
 }
+
+.profile-photo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.profile-photo img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid currentColor;
+}

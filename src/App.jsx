@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import "./App.css";
+import profile from "./assets/profile.png";
 
 
 function App() {
@@ -227,7 +228,7 @@ function App() {
           </a>
 
           <a
-            href="https://www.linkedin.com/"
+            href="https://www.linkedin.com/in/rishika-anuragi-4915ba379/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"
@@ -260,6 +261,9 @@ function App() {
         {/* HOME */}
         <section id="home" className="section hero">
           <div className="hero-inner">
+            <div className="profile-photo">
+            <img src={profile} alt="Rishika Anuragi" />
+            </div>
             <p className="hero-kicker">portfolio · v1.0</p>
 
             <div className="terminal">
@@ -615,9 +619,10 @@ function App() {
                 <li>
                   <span className="contact-label">GitHub</span>
                   <a
-                    href="https://github.com/"
+                    href="https://github.com/rishika-dev18"
                     target="_blank"
                     rel="noopener noreferrer"
+                    aria-label="GitHub"
                   >
                     github.com/rishika-anuragi
                   </a>
