@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import "./App.css";
 
+
 function App() {
   useEffect(() => {
     // Typing animation
@@ -305,12 +306,14 @@ function App() {
               </a>
 
               <a
-                href="/assets/Rishika_Anuragi_Resume.pdf"
-                className="btn btn-ghost"
-                download
+              href="/Rishika_Anuragi_Resume.pdf"
+              className="btn btn-ghost"
+      
+              download
               >
-                Download résumé
-              </a>
+              Download résumé
+            </a>
+              
             </div>
           </div>
         </section>
